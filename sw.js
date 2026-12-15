@@ -2,7 +2,7 @@
    and the qibla work with no connection. All 114 surahs are inline in
    index.html, so caching the shell caches the whole Quran. Reciter audio is
    NOT cached here: the app stores surahs the user downloads in IndexedDB. */
-const VERSION = 'nour-feef97acae';
+const VERSION = 'nour-bca2ab9458';
 const SHELL = [
   './',
   './index.html',
